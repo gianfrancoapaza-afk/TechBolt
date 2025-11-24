@@ -1,0 +1,22 @@
+# Android / IntelliJ / Gradle
+.gradle/
+build/
+**/build/
+local.properties
+/.idea/
+*.iml
+*.hprof
+
+# Android Studio captures
+captures/
+
+# Keystore
+*.jks
+*.keystore
+
+# Firebase / Google services (do NOT commit secrets)
+app/google-services.json
+
+# OS files
+.DS_Store
+Thumbs.db
